@@ -1,3 +1,12 @@
+# 0.21.9
+
+* Rebuilt to get the latest AL2023 updates.
+* Update SSM version to 3.3.6133.0
+* Update corgid dependencies ([#114], [#116])
+
+[#114]: https://github.com/bottlerocket-os/bottlerocket-control-container/pull/114
+[#116]: https://github.com/bottlerocket-os/bottlerocket-control-container/pull/116
+
 # 0.21.8
 
 * Update SSM version to 3.3.5828.0
